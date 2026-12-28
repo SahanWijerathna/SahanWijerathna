@@ -1,4 +1,4 @@
-# https-github.com-SahanWijerathna<div align="center">
+
   <!-- Header Typing Animation -->
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi+there,+I'm+Kalana+Sahan!+%F0%9F%91%8B;Software+Engineering+Undergraduate;Full-Stack+%26+Backend+Developer;UI%2FUX+Enthusiast" alt="Typing SVG" />
