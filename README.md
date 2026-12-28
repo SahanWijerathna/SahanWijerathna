@@ -1,4 +1,4 @@
-
+<div align="center">
   <!-- Header Typing Animation -->
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi+there,+I'm+Kalana+Sahan!+%F0%9F%91%8B;Software+Engineering+Undergraduate;Full-Stack+%26+Backend+Developer;UI%2FUX+Enthusiast" alt="Typing SVG" />
@@ -67,12 +67,14 @@
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=SahanWijerathna&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SahanWijerathna&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SahanWijerathna&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
+<br>
+
+<!-- Snake Game Animation -->
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SahanWijerathna&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
 </div>
 
 ---
